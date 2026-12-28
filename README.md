@@ -43,7 +43,7 @@
 
 <br>
 
-<details open>
+<details>
   <summary><b> 👒</b></summary>
   <br>
   
@@ -61,7 +61,7 @@
 </div>
 <br>
 
-<details open>
+<details>
   <summary><b> 🧺</b></summary>
   <br>
   
