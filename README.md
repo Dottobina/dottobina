@@ -1,9 +1,8 @@
 <div align="center">
   <!-- Main Graphic -->
-  <img src="2026_12_28_0pv_Kleki.png" width="830" alt="Banner" />
-  
+  <img src="2026_12_28_0uc_Kleki.png" width="830" alt="Banner" /> 
   <br><br>
-
+  
   <p>
     <sub> 　&nbsp;&nbsp; ᣟ𓏼ᩙ 　๑𖡻　 vespera &nbsp; ou &nbsp; blessed 　　၇𓈒ֺּ♡</sub>
   </p>
@@ -12,15 +11,11 @@
     <sub> 　&nbsp; ✿゙ ꪆ𓂂۫ 　 pronouns　change　w/　fronters 𓈒 &nbsp; iwc 𓈒 &nbsp;&nbsp; ilmfs  𓈒 </sub>
   </p>
 
-  <!-- Optional: Visitor counter badge -->
- <div align="center">
-  <img src="https://getloli.com" alt="observers" />
-</div>
+ <!-- divider -->
+ <p>
+    <sub> 　&nbsp;&nbsp; ⠀ ◞ ྀི◟ ͜ ◞ ྀི◟ ͜ ◞ ྀི◟ ͜ ◞ ྀི◟ ͜ ◞ ྀི◟ ͜ ◞ ྀི◟ ͜ ◞ ྀི◟ ͜ ◞ ྀི◟ ͜ ◞ ྀི◟</sub>
+  </p>
 
-
-  <div align="center">
-  <!-- Main Graphic -->
-  <img src="divider1.png" width="830" alt="Profile Banner" />
   
   <br><br>
 <div align="center">
