@@ -5,11 +5,11 @@
   <br><br>
 
   <p>
-    <sub> 　&nbsp;&nbsp; ᣟ𓏼ᩙ  ๑𖡻  vespera &nbsp; ou &nbsp; blessed  ၇𓈒ֺּ♡</sub>
+    <sub> 　&nbsp;&nbsp; ᣟ𓏼ᩙ 　๑𖡻　 vespera &nbsp; ou &nbsp; blessed 　　၇𓈒ֺּ♡</sub>
   </p>
   
   <p>
-    <sub> 　&nbsp; ✿゙ ꪆ𓂂۫ pronouns　change　w/　fronters 𓈒 &nbsp; iwc 𓈒 &nbsp;&nbsp; ilmfs  𓈒 </sub>
+    <sub> 　&nbsp; ✿゙ ꪆ𓂂۫ 　 pronouns　change　w/　fronters 𓈒 &nbsp; iwc 𓈒 &nbsp;&nbsp; ilmfs  𓈒 </sub>
   </p>
 
   <!-- Optional: Visitor counter badge -->
@@ -73,13 +73,3 @@
     
   ✙꒱ .　feel free to tell me your interests so i may get into them.
 </details>
-
-</div>
-
-<div align="center">
-  <!-- Main Graphic -->
-  <img src="divider1.png" width="830" alt="Banner" />
-  
-  <br><br>
-
-
