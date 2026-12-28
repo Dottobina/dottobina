@@ -3,6 +3,11 @@
   <img src="2026_12_28_0uc_Kleki.png" width="830" alt="Banner" /> 
   <br><br>
   
+   <!-- divider -->
+ <p>
+    <sub> 　&nbsp;&nbsp; ⠀ ◞ ྀི◟ ͜ ◞ ྀི◟ ͜ ◞ ྀི◟ ͜ ◞ ྀི◟ ͜ ◞ ྀི◟ ͜ ◞ ྀི◟ ͜ ◞ ྀི◟ ͜ ◞ ྀི◟ ͜ ◞ ྀི◟</sub>
+  </p>
+  
   <p>
     <sub> 　&nbsp;&nbsp; ᣟ𓏼ᩙ 　๑𖡻　 vespera &nbsp; ou &nbsp; blessed 　　၇𓈒ֺּ♡</sub>
   </p>
