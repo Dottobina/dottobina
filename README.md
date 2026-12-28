@@ -1,12 +1,19 @@
 <div align="center">
   <!-- Main Graphic -->
-  <img src="your-main-graphic.png" width="830" alt="Profile Banner" />
+  <img src="Untitled103_20261228134938.png" width="830" alt="Profile Banner" />
   
   <br><br>
-
-  <!-- Optional: Small decorative divider or text row like the bottom of your example -->
+  <div align="center">
+  <!-- divider -->
+  <img src="Untitled103_20261228135659.png" width="830" alt="Profile Banner" />
+  
+  <br><br>
   <p>
-    <sub>─── ⋆⋅☆⋅⋆ ─── &nbsp;&nbsp; name &nbsp; / &nbsp; pronouns &nbsp; ✦ &nbsp; timezone &nbsp;&nbsp; ─── ⋆⋅☆⋅⋆ ───</sub>
+    <sub> 　　　&nbsp;&nbsp; vespera &nbsp; ou &nbsp; blessed </sub>
+  </p>
+  
+  <p>
+    <sub> 　　　&nbsp; pronouns　change　w/　fronters &nbsp; timezone &nbsp;&nbsp; ─── ⋆⋅☆⋅⋆ ───</sub>
   </p>
 
   <!-- Optional: Visitor counter badge -->
