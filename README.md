@@ -1,50 +1,85 @@
 <div align="center">
   <!-- Main Graphic -->
-  <img src="2026_12_28_0pv_Kleki.png" width="830" alt="Profile Banner" />
+  <img src="2026_12_28_0pv_Kleki.png" width="830" alt="Banner" />
   
   <br><br>
 
   <p>
-    <sub> 　&nbsp;&nbsp; vespera &nbsp; ou &nbsp; blessed </sub>
+    <sub> 　&nbsp;&nbsp; ᣟ𓏼ᩙ  ๑𖡻  vespera &nbsp; ou &nbsp; blessed  ၇𓈒ֺּ♡</sub>
   </p>
   
   <p>
-    <sub> 　&nbsp; pronouns　change　w/　fronters &nbsp; iwc &nbsp;&nbsp; ilmfs</sub>
+    <sub> 　&nbsp; ✿゙ ꪆ𓂂۫ pronouns　change　w/　fronters 𓈒 &nbsp; iwc 𓈒 &nbsp;&nbsp; ilmfs  𓈒 </sub>
   </p>
 
   <!-- Optional: Visitor counter badge -->
-  <img src="https://komarev.com" alt="Profile Views" />
+ <div align="center">
+  <img src="https://getloli.com" alt="observers" />
 </div>
+
 
   <div align="center">
   <!-- Main Graphic -->
-  <img src="Untitled103_20261228135659.png" width="830" alt="Profile Banner" />
+  <img src="divider1.png" width="830" alt="Profile Banner" />
   
   <br><br>
 <div align="center">
 
 <details>
-  <summary><b> extended </b></summary>
+  <summary><b> 🪻 </b></summary>
   <br>
-  ✙꒱ .　we may not socialize first and take a lot of
-  breaks to recharge our energy. 
   
-  ✙꒱ .　always open for friends ^.^
+  ✙꒱ .　ask for pronouns if not stated or use he/they
   
-  ✙꒱ .　feel free to cuddle and interact unless stated otherwise
+  ✙꒱ .　semi-active!! we may not socialize first and take a lot of breaks to recharge our energy. 
+  
+  ✙꒱ .　 c+h! feel free to cuddle and interact unless stated otherwise .
+  
+  ✙꒱ .　preferably whisper to us while messaging, else we're not going to be able to keep up with you.
+  
+  ✙꒱ .　always open for friends ^.^ ask for other socials too.
 
 </details>
 
 <br>
 
 <details open>
-  <summary><b> dni</b></summary>
+  <summary><b> 👒</b></summary>
   <br>
-  we block freely, however DNI if you are:
+  
   ✙꒱ .　endogenic/mixed origin system.
+  
   ✙꒱ .　pro harmful contact/paraphiles.
+  
+  ✙꒱ . standard dni　+　ages under 14 and over 19
+  
+  ✙꒱ .　stealing designs = block. ask to take inspo.
+  
   ✙꒱ .　anything negative, annoying, etc, we will block.
 </details>
 
 </div>
+<br>
+
+<details open>
+  <summary><b> 🧺</b></summary>
+  <br>
+  
+  ✙꒱ .　games: blocktales (roblox), fnaf, halo, tekken, crk (somewhat), yttd (have not finished any), & more.
+  
+  ✙꒱ .　webseries: law of talos + endzone, eddsworld, luluyam
+  
+  ✙꒱ . shows/animes: steven universe, fullmetal alchemist (03 & brotherhood), demon slayer, welcome to demon school iruma kun, etc.
+    
+  ✙꒱ .　feel free to tell me your interests so i may get into them.
+</details>
+
+</div>
+
+<div align="center">
+  <!-- Main Graphic -->
+  <img src="divider1.png" width="830" alt="Banner" />
+  
+  <br><br>
+
 
